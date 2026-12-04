@@ -13,11 +13,11 @@
       "url": "https://muse.ai"
     },
     {
-      "checked": "2026-11-27",
+      "checked": "2026-12-03",
       "currency": "USD",
       "id": "chatgpt-plus",
       "logo": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128",
-      "note": "",
+      "note": "Цена США — 20 $; веб-витрина для Украины — 30 $; в Google Play — 889 ₴ + наценка 15–20 ₴.",
       "plan": "Plus",
       "price_month": 20,
       "price_year": null,
@@ -49,11 +49,11 @@
       "url": "https://claude.com/pricing"
     },
     {
-      "checked": "2026-11-27",
+      "checked": "2026-12-03",
       "currency": "UAH",
       "id": "gemini-ai-pro",
       "logo": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128",
-      "note": "Обычная цена — 909,99 ₴/мес. У владельца подписка за 229,99 ₴/мес, эта цена держится до 04.02.2027.",
+      "note": "Обычная цена — 909,99 ₴/мес. У владельца подписка за 229,99 ₴/мес; списания — 3-го числа (декабрьское прошло 03.12.2026), повышение до 909,99 ₴ — к 03.02.2027.",
       "plan": "AI Pro",
       "price_month": 909.99,
       "price_year": null,
@@ -85,11 +85,11 @@
       "url": "https://gemini.google/subscriptions"
     },
     {
-      "checked": "2026-11-27",
+      "checked": "2026-12-03",
       "currency": "USD",
       "id": "supergrok",
       "logo": "https://www.google.com/s2/favicons?domain=x.ai&sz=128",
-      "note": "xAI больше не продаёт тариф с именем SuperGrok. Актуальная линейка Grok: Plus — 8 $, Premium — 30 $, Super — 100 $. Чёрная пятница до 02.12.2026: Premium — платишь за 1 месяц, второй бесплатно (30 $ за 2 месяца).",
+      "note": "xAI больше не продаёт тариф с именем SuperGrok. Актуальная линейка Grok: Plus — 8 $, Premium — 30 $, Super — 100 $. Акция «1+1» по Premium закончилась 02.12.2026.",
       "plan": "SuperGrok",
       "price_month": null,
       "price_year": null,
@@ -183,6 +183,6 @@
   ],
   "note": "Цены официальных витрин для региона Украина. Файл ведёт Афина; приложение обновляет раздел «Цены подписок» по этому файлу раз в сутки. price = null означает: цена в работе, Афина проверяет по официальной витрине.",
   "region": "UA",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "version": 1
 }
